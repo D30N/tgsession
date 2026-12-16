@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ml">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -271,13 +271,9 @@
   </head>
   <body>
     <main>
-      <div class="lang-row">
-        <div class="lang-toggle" role="group" aria-label="ഭാഷ / Language">
-          <button id="langMl" type="button" class="active" aria-pressed="true">മലയാളം</button>
-          <button id="langEn" type="button" aria-pressed="false">English</button>
-        </div>
-      </div>
 
+
+      <div style="display:flex;justify-content:center;margin-bottom:10px"><svg width="72" height="72" viewBox="0 0 240 240" role="img" aria-label="Telegram"><circle cx="120" cy="120" r="120" fill="#2AABEE"/><path fill="#fff" d="M98.8 174.6l-4.6 45.2c6.6 0 9.5-2.8 12.9-6.2l31-29.6 64.3 47.2c11.8 6.5 20.2 3.1 23.4-10.9L268 22.1c3.8-17.2-6.2-24-17.7-19.8L-2.4 99.4c-16.6 6.5-16.3 15.8-2.8 20l64.7 20.2L209.8 44.8c7.1-4.7 13.5-2.1 8.2 2.6L98.8 174.6z" transform="scale(0.72) translate(18,8)"/></svg></div>
       <h1 data-i18n="title">ടെലിഗ്രാം സെഷൻ സ്ട്രിംഗ് ഉണ്ടാക്കാം</h1>
       <p class="lead" data-i18n="lead">കമ്പ്യൂട്ടർ വേണ്ട — ഫോണിൽ നിന്ന് തന്നെ ചെയ്യാം. API ID-യും API Hash-ഉം ഫോൺ നമ്പറും കൊടുത്ത്, ടെലിഗ്രാമിൽ വരുന്ന കോഡ് അടിച്ചാൽ സെഷൻ സ്ട്രിംഗ് ഇവിടെ കിട്ടും.</p>
 
@@ -368,7 +364,7 @@
 
         <details id="debugBox">
           <summary data-i18n="debugSummary">വിശദാംശങ്ങൾ (debug)</summary>
-          <p class="hint" data-i18n="debugNote">കണക്ഷന്റെ ഓരോ ഘട്ടവും ഇവിടെ കാണാം. ഇതിൽ രഹസ്യ വിവരങ്ങളൊന്നുമില്ല — പ്രശ്നം വന്നാൽ ഈ ഭാഗത്തിന്റെ സ്ക്രീൻഷോട്ട് അയക്കാം.</p>
+          <p class="hint" data-i18n="debugNote">കണക്ഷന്റെ ഓരോ ഘട്ടവും ഇവിടെ കാണാം. ഇതിൽ രഹസ്യ വിവരങ്ങളൊന്നുമില്ല.</p>
           <pre id="debugLog" aria-live="off"></pre>
           <div class="copy-row"><button class="ghost small" id="copyDebug" type="button" data-i18n="copyDebug">Debug log പകർത്തൂ</button></div>
         </details>
@@ -461,7 +457,7 @@
             errNetwork: "ടെലിഗ്രാമിലേക്ക് കണക്ട് ചെയ്യാൻ പറ്റിയില്ല. ഇന്റർനെറ്റ് ഉണ്ടോ എന്ന് നോക്കി വീണ്ടും ശ്രമിക്കൂ.",
             errGeneric: "എന്തോ പിഴച്ചു. വീണ്ടും ശ്രമിക്കൂ.",
             debugSummary: "വിശദാംശങ്ങൾ (debug)",
-            debugNote: "കണക്ഷന്റെ ഓരോ ഘട്ടവും ഇവിടെ കാണാം. ഇതിൽ രഹസ്യ വിവരങ്ങളൊന്നുമില്ല — പ്രശ്നം വന്നാൽ ഈ ഭാഗത്തിന്റെ സ്ക്രീൻഷോട്ട് അയക്കാം.",
+            debugNote: "കണക്ഷന്റെ ഓരോ ഘട്ടവും ഇവിടെ കാണാം. ഇതിൽ രഹസ്യ വിവരങ്ങളൊന്നുമില്ല.",
             copyDebug: "Debug log പകർത്തൂ",
             errInsecure: "ഈ പേജ് https വിലാസത്തിൽ തന്നെ തുറക്കണം, അല്ലെങ്കിൽ ബ്രൗസർ crypto ഉപയോഗിക്കാൻ സമ്മതിക്കില്ല.",
             errNoAuthKey: "ടെലിഗ്രാമിലേക്ക് കണക്ട് ആയെങ്കിലും auth key ഉണ്ടായില്ല, അതുകൊണ്ട് നിർത്തി. വീണ്ടും ശ്രമിക്കൂ — അടുത്ത ശ്രമത്തിൽ മറ്റൊരു ടെലിഗ്രാം സെർവർ (DC) ഉപയോഗിക്കും."
@@ -545,14 +541,14 @@
             errNetwork: "Could not connect to Telegram. Check your internet and try again.",
             errGeneric: "Something went wrong. Try again.",
             debugSummary: "Details (debug)",
-            debugNote: "Each connection step is shown here. It contains no secret information — if something fails, you can send a screenshot of this part.",
+            debugNote: "Each connection step is shown here. It contains no secret information.",
             copyDebug: "Copy debug log",
             errInsecure: "This page must be opened over https, otherwise the browser will not allow crypto.",
             errNoAuthKey: "Connected to Telegram but no auth key was created, so this attempt was stopped. Retry — the next attempt will use a different Telegram server (DC)."
           }
         };
 
-        var lang = "ml";
+        var lang = "en";
         function t(key, vars) {
           var s = (STRINGS[lang] && STRINGS[lang][key]) || STRINGS.ml[key] || key;
           if (vars) {
@@ -949,13 +945,13 @@
         }
 
         function applyLang(next) {
-          lang = next === "en" ? "en" : "ml";
+          lang = "en";
           document.documentElement.lang = lang;
           els.metaDesc.setAttribute("content", t("metaDesc"));
-          els.langMl.classList.toggle("active", lang === "ml");
-          els.langEn.classList.toggle("active", lang === "en");
-          els.langMl.setAttribute("aria-pressed", lang === "ml" ? "true" : "false");
-          els.langEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+          if (els.langMl) els.langMl.classList.toggle("active", lang === "ml");
+          if (els.langEn) els.langEn.classList.toggle("active", lang === "en");
+          if (els.langMl) els.langMl.setAttribute("aria-pressed", lang === "ml" ? "true" : "false");
+          if (els.langEn) els.langEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
           document.querySelectorAll("[data-i18n]").forEach(function (el) {
             el.textContent = t(el.getAttribute("data-i18n"));
           });
@@ -972,8 +968,8 @@
           renderAccountInfo();
           renderPwToggle();
         }
-        els.langMl.addEventListener("click", function () { applyLang("ml"); });
-        els.langEn.addEventListener("click", function () { applyLang("en"); });
+        if (els.langMl) els.langMl.addEventListener("click", function () { applyLang("en"); });
+        if (els.langEn) els.langEn.addEventListener("click", function () { applyLang("en"); });
 
         function friendlyErrorSpec(err) {
           var msg = (err && (err.errorMessage || err.message)) || String(err || "");
@@ -1346,7 +1342,7 @@
         // പരിശോധനയ്ക്ക് വേണ്ടി മാത്രം: ഫോർമാറ്റ് ഫംഗ്ഷനുകൾ പുറത്ത് കാണിക്കാം
         window.__tgSessionFormats = { telethonString: telethonString, pyrogramString: pyrogramString };
 
-        applyLang("ml");
+        applyLang("en");
         showStep(1);
         debugLog("page loaded, secureContext=" + window.isSecureContext +
           ", crypto.subtle=" + !!(window.crypto && window.crypto.subtle) +
