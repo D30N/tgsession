@@ -1357,5 +1357,16 @@
         preload();
       })();
     </script>
-  </body>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script>
+/* live presence tracker: counts toward deepakdeon.in online counter */
+(function(){try{
+ if(typeof window.supabase==="undefined")return;
+ var client=window.supabase.createClient("https://aetidsjdgskpjwqhfufc.supabase.co","eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFldGlkc2pkZ3NrcGp3cWhmdWZjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQxNTQ2MjEsImV4cCI6MjEwOTczMDYyMX0.JBCF2b_4drnWpZuYQQ83tDBdh0EniZUGYGmmPy_RhzE");
+ var myId=Math.random().toString(36).slice(2)+Date.now().toString(36);
+ var channel=client.channel("deepakdeon-presence",{config:{presence:{key:myId}}});
+ channel.subscribe(function(s){if(s==="SUBSCRIBED")channel.track({online_at:new Date().toISOString(),site:location.hostname});});
+}catch(e){}})();
+</script>
+</body>
 </html>
